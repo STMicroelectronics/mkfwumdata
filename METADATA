@@ -1,0 +1,8 @@
+name: "mkfwumdata"
+description: "FWU (PSA Firmware Update) metadata generator tool derived from U-Boot, built for the host."
+third_party {
+  homepage: "https://www.st.com/"
+  version: "v6.2.1"
+  last_upgrade_date { year: 2026 month: 12 day: 4 }
+  license_type: RESTRICTED
+}
